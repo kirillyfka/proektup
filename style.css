@@ -1,0 +1,51 @@
+body{
+  text-align: center;
+  background: linear-gradient(to top, #ff0000, #ffff90, #0000ff);
+}
+
+.knopka {
+    width:200px;
+  height:150px;
+}
+ .kartinki {
+    width:500px;
+    height:450px;
+    text-align: center;
+ }
+
+.knopka {
+  width: 350px;
+  height: 350px;
+  border-radius: 10%;
+}
+
+.knopka:hover {
+  content: url("https://img.freepik.com/premium-photo/3d-unchecked-checkbox-empty-checkbox-3d-illustration_115990-1088.jpg?semt=ais_hybrid&w=740")
+}
+
+h1{
+  text-align: center;
+}
+
+h2{
+  text-align: center;
+}
+
+h3{
+  text-align: center;
+}
+
+h5 {
+  text-align: center;
+}
+
+h6 {
+  text-align: center;
+}
+
+.text {
+ color: rgb(0, 255, 179);
+}
+.text1 {
+  color: rgb(255, 245, 137);
+}
